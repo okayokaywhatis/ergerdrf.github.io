@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELIJAH PROXY - Scramjet Powered</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background -->
+    <div class="bg-animation"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-rocket"></i>
+                <span>ELIJAH PROXY</span>
+                <span class="powered">Scramjet Powered</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-link active" data-page="home">Home</a>
+                <a href="#" class="nav-link" data-page="browser">Browser</a>
+                <a href="#" class="nav-link" data-page="games">Games</a>
+                <a href="#" class="nav-link" data-page="apps">Apps</a>
+                <a href="#" class="nav-link" data-page="settings">Settings</a>
+            </div>
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="tab-cloak" id="tabCloak">
+                    <i class="fas fa-eye-slash"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <div class="page active" id="homePage">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">ELIJAH PROXY</span>
+                    </h1>
+                    <p class="hero-subtitle">Powered by Scramjet - Advanced Interception Proxy Technology</p>
+                    
+                    <div class="search-container">
+                        <form id="searchForm" class="search-form">
+                            <div class="search-input-wrapper">
+                                <i class="fas fa-search search-icon"></i>
+                                <input 
+                                    type="text" 
+                                    id="searchInput" 
+                                    placeholder="Search Google or enter a URL..."
+                                    autocomplete="off"
+                                >
+                                <button type="submit" class="search-btn">
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="proxy-info">
+                        <div class="info-card">
+                            <i class="fas fa-bolt"></i>
+                            <h3>Scramjet Technology</h3>
+                            <p>Advanced interception-based proxy for maximum compatibility</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h3>Bypass Censorship</h3>
+                            <p>Evade any web filter or restriction</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-gamepad"></i>
+                            <h3>Gaming Support</h3>
+                            <p>Roblox, Now.gg, Geforce NOW compatible</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-sites">
+                        <h3>Popular Sites</h3>
+                        <div class="sites-grid">
+                            <button class="site-btn" data-url="https://youtube.com">
+                                <i class="fab fa-youtube"></i>
+                                <span>YouTube</span>
+                            </button>
+                            <button class="site-btn" data-url="https://discord.com">
+                                <i class="fab fa-discord"></i>
+                                <span>Discord</span>
+                            </button>
+                            <button class="site-btn" data-url="https://tiktok.com">
+                                <i class="fab fa-tiktok"></i>
+                                <span>TikTok</span>
+                            </button>
+                            <button class="site-btn" data-url="https://twitter.com">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </button>
+                            <button class="site-btn" data-url="https://roblox.com">
+                                <i class="fab fa-roblox"></i>
+                                <span>Roblox</span>
+                            </button>
+                            <button class="site-btn" data-url="https://github.com">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Browser Page -->
+        <div class="page" id="browserPage">
+            <div class="browser-container">
+                <div class="browser-toolbar">
+                    <div class="nav-buttons">
+                        <button id="browserBack" title="Back">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <button id="browserForward" title="Forward">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button id="browserReload" title="Reload">
+                            <i class="fas fa-redo"></i>
+                        </button>
+                        <button id="browserHome" title="Home">
+                            <i class="fas fa-home"></i>
+                        </button>
+                    </div>
+                    <div class="url-bar">
+                        <i class="fas fa-lock"></i>
+                        <input 
+                            type="text" 
+                            id="browserUrl" 
+                            placeholder="Enter URL or search..."
+                            value="elijah://home"
+                        >
+                        <button id="browserGo">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <div class="browser-options">
+                        <select id="transportMethod">
+                            <option value="libcurl">Libcurl (Recommended)</option>
+                            <option value="epoxy">Epoxy</option>
+                            <option value="bare">Bare</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="browser-content">
+                    <div class="browser-home" id="browserHome">
+                        <h2>Scramjet Browser</h2>
+                        <p>Advanced interception proxy technology</p>
+                        <div class="transport-info">
+                            <h3>Transport Methods:</h3>
+                            <ul>
+                                <li><strong>Libcurl:</strong> Highest compatibility, best for games</li>
+                                <li><strong>Epoxy:</strong> Fast for simple sites</li>
+                                <li><strong>Bare:</strong> Basic proxy functionality</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="scramjetFrame"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Games Page -->
+        <div class="page" id="gamesPage">
+            <div class="games-container">
+                <div class="games-header">
+                    <h2>Games - Scramjet Enhanced</h2>
+                    <p>Full gaming support with Scramjet technology</p>
+                </div>
+                <div class="games-grid">
+                    <div class="game-card" data-url="https://now.gg/play/roblox-corporation/5349/roblox">
+                        <div class="game-thumbnail">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="game-info">
+                            <h3>Roblox</h3>
+                            <p>Full Roblox gameplay via Now.gg</p>
+                            <div class="game-badge">Scramjet Optimized</div>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                    
+                    <div class="game-card" data-url="https://1v1.lol">
+                        <div class="game-thumbnail">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <div class="game-info">
+                            <h3>1v1.LOL</h3>
+                            <p>Build battle royale game</p>
+                            <div class="game-badge">Full Support</div>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                    
+                    <div class="game-card" data-url="https://shellshock.io">
+                        <div class="game-thumbnail">
+                            <i class="fas fa-egg"></i>
+                        </div>
+                        <div class="game-info">
+                            <h3>Shell Shockers</h3>
+                            <p>Egg shooting multiplayer</p>
+                            <div class="game-badge">Multiplayer</div>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                    
+                    <div class="game-card" data-url="https://slope-game.io">
+                        <div class="game-thumbnail">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <div class="game-info">
+                            <h3>Slope</h3>
+                            <p>Fast-paced downhill game</p>
+                            <div class="game-badge">Fast</div>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                    
+                    <div class="game-card" data-url="https://paper-io.com">
+                        <div class="game-thumbnail">
+                            <i class="fas fa-square"></i>
+                        </div>
+                        <div class="game-info">
+                            <h3>Paper.io 2</h3>
+                            <p>Territory capture game</p>
+                            <div class="game-badge">Strategy</div>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                    
+                    <div class="game-card" data-url="https://krunker.io">
+                        <div class="game-thumbnail">
+                            <i class="fas fa-crosshairs"></i>
+                        </div>
+                        <div class="game-info">
+                            <h3>Krunker</h3>
+                            <p>FPS shooter game</p>
+                            <div class="game-badge">FPS</div>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Apps Page -->
+        <div class="page" id="appsPage">
+            <div class="apps-container">
+                <div class="apps-header">
+                    <h2>Apps - Unblocked</h2>
+                    <p>All your favorite apps with Scramjet bypass</p>
+                </div>
+                <div class="apps-grid">
+                    <div class="app-card" data-url="https://youtube.com">
+                        <div class="app-icon">
+                            <i class="fab fa-youtube"></i>
+                        </div>
+                        <h3>YouTube</h3>
+                        <p>Watch unlimited videos</p>
+                    </div>
+                    <div class="app-card" data-url="https://discord.com">
+                        <div class="app-icon">
+                            <i class="fab fa-discord"></i>
+                        </div>
+                        <h3>Discord</h3>
+                        <p>Chat and voice platform</p>
+                    </div>
+                    <div class="app-card" data-url="https://tiktok.com">
+                        <div class="app-icon">
+                            <i class="fab fa-tiktok"></i>
+                        </div>
+                        <h3>TikTok</h3>
+                        <p>Short video platform</p>
+                    </div>
+                    <div class="app-card" data-url="https://twitter.com">
+                        <div class="app-icon">
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                        <h3>Twitter</h3>
+                        <p>Social media platform</p>
+                    </div>
+                    <div class="app-card" data-url="https://instagram.com">
+                        <div class="app-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <h3>Instagram</h3>
+                        <p>Photo sharing</p>
+                    </div>
+                    <div class="app-card" data-url="https://spotify.com">
+                        <div class="app-icon">
+                            <i class="fab fa-spotify"></i>
+                        </div>
+                        <h3>Spotify</h3>
+                        <p>Music streaming</p>
+                    </div>
+                    <div class="app-card" data-url="https://github.com">
+                        <div class="app-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>Code repository</p>
+                    </div>
+                    <div class="app-card" data-url="https://reddit.com">
+                        <div class="app-icon">
+                            <i class="fab fa-reddit"></i>
+                        </div>
+                        <h3>Reddit</h3>
+                        <p>Discussion platform</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Settings Page -->
+        <div class="page" id="settingsPage">
+            <div class="settings-container">
+                <h2>Settings</h2>
+                <div class="settings-grid">
+                    <div class="setting-card">
+                        <h3>Scramjet Settings</h3>
+                        <div class="setting-item">
+                            <label>Transport Method</label>
+                            <select id="globalTransport">
+                                <option value="libcurl">Libcurl (Recommended)</option>
+                                <option value="epoxy">Epoxy</option>
+                                <option value="bare">Bare</option>
+                            </select>
+                        </div>
+                        <div class="setting-item">
+                            <label>WISP Server</label>
+                            <input type="text" id="wispServer" value="wss://wisp.mercurywork.shop/" placeholder="WISP Server URL">
+                        </div>
+                        <div class="setting-item">
+                            <label>Auto Register SW</label>
+                            <input type="checkbox" id="autoRegisterSW" checked>
+                        </div>
+                    </div>
+                    
+                    <div class="setting-card">
+                        <h3>Appearance</h3>
+                        <div class="setting-item">
+                            <label>Theme</label>
+                            <select id="theme">
+                                <option value="dark">Dark</option>
+                                <option value="light">Light</option>
+                            </select>
+                        </div>
+                        <div class="setting-item">
+                            <label>Particles</label>
+                            <input type="checkbox" id="particles" checked>
+                        </div>
+                    </div>
+                    
+                    <div class="setting-card">
+                        <h3>Privacy</h3>
+                        <div class="setting-item">
+                            <label>Tab Cloak</label>
+                            <select id="cloakSite">
+                                <option value="none">None</option>
+                                <option value="classroom">Google Classroom</option>
+                                <option value="drive">Google Drive</option>
+                                <option value="docs">Google Docs</option>
+                            </select>
+                        </div>
+                        <div class="setting-item">
+                            <label>Clear Data</label>
+                            <button class="btn btn-danger" id="clearData">Clear All Data</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Error Display -->
+    <div id="errorDisplay" class="error-display" style="display: none;">
+        <div class="error-content">
+            <h3>Proxy Error</h3>
+            <p id="errorMessage"></p>
+            <pre id="errorDetails"></pre>
+            <button onclick="this.parentElement.parentElement.style.display='none'">Close</button>
+        </div>
+    </div>
+
+    <!-- Loading Indicator -->
+    <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Initializing Scramjet...</p>
+        </div>
+    </div>
+
+    <!-- Scramjet Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@mercuryworkshop/scramjet@latest/dist/scramjet.all.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mercuryworkshop/bare-mux@latest/dist/index.js"></script>
+    
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
